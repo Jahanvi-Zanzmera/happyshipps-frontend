@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-gradient-start: #F6C094;
+    --color-gradient-end: #A87FFE;
+    --color-gradient-end-light: #b18cfe;
+    --color-background: #ECEFF3;
+    --color-border: #DFE1E7;
+    --color-box-shadow: #0D0D120F;
+    --white: #fff;
+    --black: #000;
+
+}
+
+::selection {
+    background: var(--color-gradient-end-light);
+    color: var(--white);
+}
+
+.outer-circle {
+    background: linear-gradient(180deg, var(--color-background) 0%, var(--color-background) 0.01%, rgba(236, 239, 243, 0) 100%);
+    border-radius: 50%;
+    border-image-source: linear-gradient(180deg, var(--color-border) 0%, rgba(223, 225, 231, 0) 100%);
+    border-image-slice: 1;
+    box-shadow: 0px 1px 2px 0px var(--color-box-shadow);
+}
+
+.inner-circle {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+}
+
+.w-480 {
+    width: 480px;
+}
+
+
+.auth-form-container {
+    background-image: url('../../public/png/Background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Media query for 3xl devices (1920px and above) */
+@media (min-width: 1920px) {
+    .responsive-div {
+        height: 75vh;
+    }
+}
+
+/* Media query for 4xl devices (2560px and above) */
+@media (min-width: 2560px) {
+    .responsive-div {
+        height: 75vh;
+    }
+}
+
+/* Media query for 5xl devices (3840px and above) */
+@media (min-width: 3840px) {
+    .responsive-div {
+        height: 75vh;
+    }
+}

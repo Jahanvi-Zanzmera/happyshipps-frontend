@@ -1,0 +1,24 @@
+
+:root{
+    --light-grey: #F6F8FA;
+    --color-gradient-start: #F6C094;
+    --color-gradient-end: #A87FFE;
+    --txt-light-grey: #666D80;
+    --light-purple: #9960FF;
+}
+
+.bg-light-grey{
+    background-color: var(--light-grey);
+}
+
+.txt-light-grey{
+    color: var(--txt-light-grey);
+}
+
+.bg-custom-gradient {
+    background-image: linear-gradient(to right, var(--color-gradient-start), var(--color-gradient-end));
+}
+
+.bg-light-purple{
+    background-color: var(--light-purple);
+}

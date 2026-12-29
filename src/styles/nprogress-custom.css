@@ -1,0 +1,25 @@
+:root {
+    --theme-purple: #9960FF;
+}
+
+#nprogress .bar {
+    background: var(--theme-purple) !important;
+}
+
+#nprogress .peg {
+    box-shadow: 0 0 10px var(--theme-purple), 0 0 5px var(--theme-purple) !important;
+}
+
+#nprogress .spinner-icon {
+    border-top-color: var(--theme-purple) !important;
+    border-left-color: var(--theme-purple) !important;
+}
+
+
+.custom-toast-success .Toastify__toast-icon svg {
+    fill: var(--theme-purple) !important;
+}
+
+.custom-toast-success .Toastify__progress-bar {
+    background-color: var(--theme-purple) !important;
+}
